@@ -1,8 +1,8 @@
 {
   "name": "ai",
   "conference": "AI / AI for Science",
-  "last_updated": "2026-11-27T16:06:14.097616+00:00",
-  "paper_count": 31,
+  "last_updated": "2026-11-30T18:19:27.792864+00:00",
+  "paper_count": 30,
   "papers": [
     {
       "forum_id": "mlr-icml25-1",
@@ -307,29 +307,6 @@
       "ratings": [],
       "score": 21.0,
       "updated_at": "2026-08-14T07:42:18.885647+00:00"
-    },
-    {
-      "forum_id": "2610.00666",
-      "paper_number": -1,
-      "title": "VisionQ: Benchmarking VLM Judges on Criterion-Specific Comparisons of Computer Vision Method Outputs",
-      "authors": [
-        "Vu Dinh Xuan, Duc-Hai Nguyen, Minh-Dung Dao, Vu Quynh Giao, Quang Hong Nguyen, Binh-Son Hua, Barry O'Sullivan, David Murphy, Hoang D. Nguyen"
-      ],
-      "keywords": [
-        "cs.AI",
-        "CVPR"
-      ],
-      "abstract": "arXiv:2610.00666v2 Announce Type: replace-cross \nAbstract: Qualitative comparison figures in computer vision papers are commonly established to illustrate which method's output is best on a named criterion, such as visual sharpness or surface complexity. VisionQ investigates this important part of computer vision work beyond human judgment towards objective vision-language models (VLMs) as judges. From 1,409 CVPR and ICCV papers, it creates blind multiple-choice questions, each testing one criterion, with the correct answer based on the authors' claimed best result. The best of 21 judges aligns with the authors' claims on 69% of questions, against 32% by chance. Yet it keeps most of its accuracy without the criterion and changes its answers when the options are reordered. Trained on every ",
-      "pdf_link": "https://arxiv.org/pdf/2610.00666.pdf",
-      "forum_link": "https://arxiv.org/abs/2610.00666",
-      "submission_date": "2026-11-27T05:00:00+00:00",
-      "conference": "CVPR",
-      "source": "arxiv",
-      "average_rating": null,
-      "rating_count": 0,
-      "ratings": [],
-      "score": 13.5,
-      "updated_at": "2026-11-27T16:05:42.111664+00:00"
     },
     {
       "forum_id": "mlr-icml25-38",
