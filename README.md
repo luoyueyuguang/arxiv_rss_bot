@@ -9,429 +9,429 @@ You can click this to deploy yours
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/maydomine/arxiv_rss_bot)
 ## 📊 Statistics
 
-- **Last Updated**: 2026-12-08 17:16:36 UTC
+- **Last Updated**: 2026-12-09 19:21:12 UTC
 - **Total Papers Found**: 30
 - **Categories Monitored**: cs.AI, cs.CL, cs.DC, cs.LG, cs.AR
 
 ## 📚 Recent Papers
 
-### 1. [Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling](https://arxiv.org/abs/2612.10092v1)
+### 1. [RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection](https://arxiv.org/abs/2612.12649v1)
 
-**Authors**: Xiaoze Li, Sanye Liu, Ziyan Zhang, Zhi Yang, Yang Wei  
+**Authors**: Kunjie Qian, Hui Ma, Xiaodong Zhang, Jinpeng Hu, Zenglin Shi  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 95.5  
+**Published**: 2026-12-09  
+**Score**: 62.0  
 **Type**: new  
-**ArXiv ID**: 2612.10092v1  
+**ArXiv ID**: 2612.12649v1  
 
 #### Abstract
-Dynamic sparse attention accelerates long-context prefilling by assigning each head one structured pattern and estimating its indices online. This is a coarse decision: attention topology changes along prompts that mix prose, code, and retrieved evidence, and heuristic budgets do not control how muc...
+Conversational stance detection (CSD) remains challenging as targets are often referenced indirectly, while stances are implicitly conveyed through contextual and pragmatic cues across multiple conversational turns. Although the Chain-of-Thought (CoT) prompt enables large language models (LLMs) to p...
 
 ---
 
-### 2. [Tokens in the Bank: Cumulative Deadlines and Slack Reserves for Chunked-Prefill LLM Serving](https://arxiv.org/abs/2612.10091v1)
+### 2. [A Verifiable Agentic Shuttling-Based Quantum Compiler for Reconfigurable Atom Arrays with Neutral-Atom MLIR](https://arxiv.org/abs/2612.12096v1)
 
-**Authors**: Chao Wang, Ye Liu, Siyu Li, Qing Yang, Jin Wei, Gai Liu  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 74.0  
+**Authors**: Khushbo Qayyum, Abhoy Kole, Muhammad Hassan, Rolf Drechsler  
+**Category**: cs.AR  
+**Published**: 2026-12-09  
+**Score**: 58.0  
 **Type**: new  
-**ArXiv ID**: 2612.10091v1  
+**ArXiv ID**: 2612.12096v1  
 
 #### Abstract
-Chunked prefill lets a serving system mix prompt processing into decoding iterations, and deadline-aware schedulers size each chunk so that the iteration finishes before the earliest next-token deadline. Measuring that deadline from the last emitted token discards the slack a request accumulates whe...
+Neutral-atom quantum computing based on reconfigurable atom arrays (RAAs) has emerged as a promising platform for scalable quantum computation, offering large atom arrays, high-fidelity operations, and reconfigurable connectivity. Unlike fixed-connectivity architectures, RAAs can physically relocate...
 
 ---
 
-### 3. [Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs](https://arxiv.org/abs/2612.11435v1)
+### 3. [Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention](https://arxiv.org/abs/2612.13306v1)
 
-**Authors**: Sanghwan Kim, Kristiyan Sakalyan, Leo Schwinn, Quentin Bouniot, Zeynep Akata  
+**Authors**: Yilin Huang (Tsinghua University, China)  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 56.5  
+**Published**: 2026-12-09  
+**Score**: 52.0  
 **Type**: new  
-**ArXiv ID**: 2612.11435v1  
+**ArXiv ID**: 2612.13306v1  
 
 #### Abstract
-Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. Prior methods exploit this recursive structure at inference time, either by searching for the right block to repeat or by training a router to select one. The...
+We trained Qwen3-1.7B to answer factual questions or say I don't know, and then trained it with reinforcement learning (RL) on arithmetic puzzles. The model lost hundreds of net points per 1,000 factual questions, almost entirely on questions it had learned to decline, and puzzle accuracy did not re...
 
 ---
 
-### 4. [Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs](https://arxiv.org/abs/2612.10965v1)
+### 4. [Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning](https://arxiv.org/abs/2612.11852v1)
 
-**Authors**: Weiyang Huang, Xuefeng Bai, Kehai Chen, Yibin Chen, Min Zhang  
+**Authors**: Raj Firke, Dipesh Walte  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 55.0  
+**Published**: 2026-12-09  
+**Score**: 51.0  
 **Type**: new  
-**ArXiv ID**: 2612.10965v1  
+**ArXiv ID**: 2612.11852v1  
 
 #### Abstract
-Reasoning difficulty varies across tasks and evolves during problem solving, yet LLMs and MLLMs typically offer only coarse, preset modes, with finer-grained control often incurring additional post-training or supervision-construction costs. In this work, we reveal and harness native fine-grained co...
+Chain-of-thought (CoT) prompting treats each reasoning step as causally building on the last, yet the statistical structure of step-level errors remains uncharacterized. We adopt an AR(1) autoregressive framework to quantify step-level error dependence and show that errors in CoT are self-exciting: ...
 
 ---
 
-### 5. [Prefill Does Not Need the Full FFN](https://arxiv.org/abs/2612.10178v1)
+### 5. [Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826v1)
 
-**Authors**: Zhiyuan Wang, Xuan Luo, Sirui Zeng, Xifeng Yan  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Authors**: Tim Frey, Christian Schmitt  
+**Category**: cs.AI  
+**Published**: 2026-12-09  
 **Score**: 43.5  
 **Type**: new  
-**ArXiv ID**: 2612.10178v1  
+**ArXiv ID**: 2612.11826v1  
 
 #### Abstract
-Recent studies have shown that computation during prefill can be reduced, with several approaches focusing on skipping entire Transformer layers. In this work, we investigate prefill computation at a finer granularity by reducing feed-forward network (FFN) capacity. We ask two questions: (Q1) To wha...
+Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report p...
 
 ---
 
-### 6. [OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech](https://arxiv.org/abs/2612.11176v1)
+### 6. [XDOTP16: A Packed-INT16 Dot-Product Custom Instruction for a Five-Stage RISC-V Pipeline on a Zynq UltraScale+ FPGA](https://arxiv.org/abs/2612.12488v1)
 
-**Authors**: Mykhailo Shtopko, Ihor Stepanov, Dmytro Vodianytskyi, Oleksandr Lukashov  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Authors**: Yu-Chen Chao, Chi-Chia Tseng, How-Rern Lin  
+**Category**: cs.AR  
+**Published**: 2026-12-09  
 **Score**: 37.5  
 **Type**: new  
-**ArXiv ID**: 2612.11176v1  
+**ArXiv ID**: 2612.12488v1  
 
 #### Abstract
-Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBE...
+This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of RV32I on a Zynq UltraScale+ FPGA (PYNQ-ZU). The operation itself matches the exi...
 
 ---
 
-### 7. [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513v1)
+### 7. [Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs](https://arxiv.org/abs/2612.12701v1)
 
-**Authors**: Muhan Xiao, Shijian Li  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 36.0  
+**Authors**: Kevin Jude Concessao, Unnikrishnan Cheramangalath  
+**Category**: cs.AR  
+**Published**: 2026-12-09  
+**Score**: 36.5  
 **Type**: new  
-**ArXiv ID**: 2612.10513v1  
+**ArXiv ID**: 2612.12701v1  
 
 #### Abstract
-Looped Mixture-of-Experts (Looped MoE) models scale test-time reasoning by iterating a shared sparse core, yet decoding remains bottlenecked by expert memory bandwidth as each pass loads every expert activated across candidate tokens. We introduce LoopSeer, a lossless, training-free speculative deco...
+Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc. However, GNN processing inherits the sparse, irregular memory access patterns that have affected graph analytics while interleaving dense neural network operations. Full-batch...
 
 ---
 
-### 8. [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](https://arxiv.org/abs/2612.11346v1)
+### 8. [FlashMEM: Bridging Agent Memory and Efficient LLM Inference](https://arxiv.org/abs/2612.11982v1)
 
-**Authors**: Qi He, Yiyang Fang, Minghao Liu, Guanyu Jiang, Zhennan Shen, James Kwok, Yi R. Fung  
+**Authors**: Huanming Shen, Mengyao Xu, Jiahao Wang, Yifan Zhang, Hongtao Chen, Chen Lin, Peilin LI, Ziwei Yuan, Yongwei Wu, Mingxing Zhang  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 35.0  
+**Published**: 2026-12-09  
+**Score**: 35.5  
 **Type**: new  
-**ArXiv ID**: 2612.11346v1  
+**ArXiv ID**: 2612.11982v1  
 
 #### Abstract
-Causal diffusion language models (DLMs) combine the parallel decoding of diffusion with the tractability of autoregressive models. However, existing practice largely inherits its decoding order and reinforcement learning (RL) objective from bidirectional DLMs, leaving principles specific to the caus...
+LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve...
 
 ---
 
-### 9. [Branch Where It Matters: Counterfactual Value-Guided Search for Language Model Reasoning](https://arxiv.org/abs/2612.10107v1)
+### 9. [The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse](https://arxiv.org/abs/2612.13531v1)
 
-**Authors**: Zihan Wang, Tianyi Zhou, Rui Lin, Jie Zhou, Yuchen Huang, Wenbo Gao, Ziming Wu  
+**Authors**: Zhicheng Zheng, Cheng Zhang, Shengping Yu, Tianxiang Zhao  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
 **Score**: 34.0  
 **Type**: new  
-**ArXiv ID**: 2612.10107v1  
+**ArXiv ID**: 2612.13531v1  
 
 #### Abstract
-Inference-time search improves language-model reasoning, but most search procedures spend compute according to surface uncertainty, fixed depth, or the score of a partial trace. These signals do not answer the decision-relevant question: would changing this step alter the quality of the final answer...
+Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back whe...
 
 ---
 
-### 10. [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416v1)
+### 10. [FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization](https://arxiv.org/abs/2612.13340v1)
 
-**Authors**: Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 33.5  
-**Type**: new  
-**ArXiv ID**: 2612.11416v1  
-
-#### Abstract
-Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimod...
-
----
-
-### 11. [Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs](https://arxiv.org/abs/2612.08326v1)
-
-**Authors**: Shanmukha Guttula, Yi Zho, Rohan Kulkarni, Sadhana Kumaravel, Siva Sankalp Patel, Kshitij Fadnis, Sara Rosenthal, Sungeun An, Chad DeLuca, Hima Patel, Danish Contractor  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Authors**: Umut Can Altin, Marcel van Gerven  
+**Category**: cs.AR  
+**Published**: 2026-12-09  
 **Score**: 32.5  
 **Type**: new  
-**ArXiv ID**: 2612.08326v1  
+**ArXiv ID**: 2612.13340v1  
 
 #### Abstract
-Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \emph{Programmatic Inference} (ProgInf), an inference paradigm in which a model co...
+Mapping neural networks to field-programmable gate arrays (FPGAs) changes not only where computations execute, but also when intermediate values become available and how long they must be stored. This matters most when a tensor is shared by operators with different hardware mappings. We present FPGA...
 
 ---
 
-### 12. [Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models](https://arxiv.org/abs/2612.08358v1)
+### 11. [How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination](https://arxiv.org/abs/2612.11997v1)
 
-**Authors**: Yuanao Wang, Isabel Papadimitriou  
+**Authors**: Beatriz Almeida Felicio  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 32.5  
-**Type**: new  
-**ArXiv ID**: 2612.08358v1  
-
-#### Abstract
-How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object recognition task to investigate how information from images becomes verbalizable in models. Our primary...
-
----
-
-### 13. [Verifying and Repairing LLM Reasoning When Step Dependencies Are Uncertain](https://arxiv.org/abs/2612.10817v1)
-
-**Authors**: Zekai Wu, Yuchen Fang, Xiaodong Chen, Haoran Qiu, Shuhan Liang  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 32.5  
-**Type**: new  
-**ArXiv ID**: 2612.10817v1  
-
-#### Abstract
-Graph-based verification of language-model reasoning compiles a draft into claims and dependency edges, checks claims whose errors would reach the answer, and repairs a refuted claim by regenerating its descendants. All three steps trust the compiled edges, yet compilers omit many dependencies, so r...
-
----
-
-### 14. [Dh\\=ir: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs](https://arxiv.org/abs/2612.09052v1)
-
-**Authors**: Sashikumaar Ganesan, Paranidharan M, Pinakin Choudhary, Sushmetha Sumathi Rajendran, Palakurthi Raja Karthik, Shrey Tripathi, Ayaan Mohd, Vidit Sharma, Shubhanshu Sharma, Vishal Singh  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
 **Score**: 32.0  
 **Type**: new  
-**ArXiv ID**: 2612.09052v1  
+**ArXiv ID**: 2612.11997v1  
 
 #### Abstract
-We present Dh\=ir, a family of compact foundation models pretrained from random initialisation by ZenteiQ for offline use on edge devices in industrial, network-denied and privacy-sensitive settings. Dh\=ir 2B is a dense transformer with 2.03 billion parameters, and Dh\=ir 5B a mixture-of-experts mo...
+Compressed reasoning models are usually validated by one accuracy value at one generation budget, which hides how long chain-of-thought breaks. We study 84 compressed variant-task combinations of six reasoning models from three families, on math, science, general reasoning and code. Severe compressi...
 
 ---
 
-### 15. [Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs](https://arxiv.org/abs/2612.09976v1)
+### 12. [LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints](https://arxiv.org/abs/2612.12138v1)
 
-**Authors**: Rui Wang  
+**Authors**: Akash Bonagiri, Clara Ogus, Saee Patil, Vincent Xayasak, Varsha Sivaprakash, Angelina Lai, Shlok Khare, Setareh Rafatirad, Houman Homayoun  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 32.0  
-**Type**: new  
-**ArXiv ID**: 2612.09976v1  
-
-#### Abstract
-Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed in current implementations, both reasoning accuracy and safety refusal rate covary strongly with the s...
-
----
-
-### 16. [Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention](https://arxiv.org/abs/2612.09983v1)
-
-**Authors**: Jianping Hao, Ming Song, Qin Wang, Si Lin, Jian Sun  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 32.0  
-**Type**: new  
-**ArXiv ID**: 2612.09983v1  
-
-#### Abstract
-Hierarchical sparse attention computes a few chunks exactly and discards the rest, so a routing miss removes evidence. Representing each skipped chunk by its mean key and value keeps it visible, but a mean is a poor summary: it underestimates the chunk's attention mass, because the exponential of an...
-
----
-
-### 17. [Learning from Failed Branches for Conflict-Driven Test-Time Reasoning](https://arxiv.org/abs/2612.10089v1)
-
-**Authors**: Xin Zhang, Haoran Chen, Yuxuan Zhang, Zeyu Liu, Yifan Zhao, Minghao Xu, Jiawei Sun  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 32.0  
-**Type**: new  
-**ArXiv ID**: 2612.10089v1  
-
-#### Abstract
-Test-time search can improve language-model reasoning, but most methods discard a failed trajectory after scoring or rejecting it. Consequently, semantically equivalent mistakes are rediscovered across samples. We introduce NoGo, a training-free reasoning algorithm that turns failures into reusable ...
-
----
-
-### 18. [PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications](https://arxiv.org/abs/2612.08561v1)
-
-**Authors**: Dun Yuan, Di Wu, Xue Liu  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
 **Score**: 31.5  
 **Type**: new  
-**ArXiv ID**: 2612.08561v1  
+**ArXiv ID**: 2612.12138v1  
 
 #### Abstract
-Telecommunications applications increasingly rely on question answering (QA) for standards interpretation, troubleshooting, and operational support. In these settings, answers must be correct, attributable, and compliant with disclosure policy. We present Provenance-Aware Graph-Oriented Retrieval-Au...
+Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct, discarding information that bears directly on deployment. We sh...
 
 ---
 
-### 19. [Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining](https://arxiv.org/abs/2612.10296v1)
+### 13. [Architecture-aware Kimi Delta Attention Inference on AMX CPUs](https://arxiv.org/abs/2612.12960v1)
 
-**Authors**: Ali Elganzory, Harsh Raj, Marianna Nezhurina, Victor May, Van Khue Nguyen, David Salinas, Huu Nguyen, Jenia Jitsev  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 31.5  
+**Authors**: Yukun Zhou, Yiming Qiao, Guangxin He  
+**Category**: cs.AR  
+**Published**: 2026-12-09  
+**Score**: 26.5  
 **Type**: new  
-**ArXiv ID**: 2612.10296v1  
+**ArXiv ID**: 2612.12960v1  
 
 #### Abstract
-Can front-loading instruction and reasoning data into pre-training make permissive-first pretraining competitive with traditional non-permissive mixtures after post-training? We compare 1.7B-parameter models pretrained on 300B tokens under a fixed recipe across four pre-training datasets, of which t...
+Contemporary CPUs equipped with Intel Advanced Matrix Extensions (AMX) bring substantial matrix compute to LLM inference, while Kimi Delta Attention (KDA), a delta-rule linear-attention mechanism, is rapidly gaining adoption in production models. Yet existing KDA inference kernels target GPUs exclus...
 
 ---
 
-### 20. [Errors Have Dependents, Not Successors: Dependency-Preserving Repair for Verifier-Guided LLM Reasoning](https://arxiv.org/abs/2612.10690v1)
+### 14. [VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits](https://arxiv.org/abs/2612.13263v1)
 
-**Authors**: Shiyu Xu, Kaiwen Zhou, Yiran Song, Zixuan Ma, Hongyu Zheng, Yilin Feng  
+**Authors**: Zihao Wang, Zebiao Zhou  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 31.5  
+**Published**: 2026-12-09  
+**Score**: 25.0  
 **Type**: new  
-**ArXiv ID**: 2612.10690v1  
+**ArXiv ID**: 2612.13263v1  
 
 #### Abstract
-When a verifier rejects a step of a language model's reasoning, search methods retreat to the latest step or to the latest decision implicated in the failure, and discard every step generated after it. Many of those steps do not depend on the faulty decision. We present Splice, which removes only th...
+We present VoxNexus-MT-0.6B, a compact encoder-decoder model for direct translation across 33 languages and script variants. Structural compression, direction-aware multilingual supervision, and complementary supervised and reward-based refinement yield strong many-to-many translation with 631 milli...
 
 ---
 
-### 21. [MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation](https://arxiv.org/abs/2612.10920v1)
+### 15. [Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking](https://arxiv.org/abs/2612.11771v1)
 
-**Authors**: Bojun Jin, Geng Tu, Taiyu Niu, Yang Sun, Qianlong Wang, Ruifeng Xu  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 23.5  
+**Authors**: Hongtai Zhu, Runxuan Fang, Yechuan Xia, Jianshuo Xu, Jianwen Li, Geguang Pu  
+**Category**: cs.AI  
+**Published**: 2026-12-09  
+**Score**: 24.0  
 **Type**: new  
-**ArXiv ID**: 2612.10920v1  
+**ArXiv ID**: 2612.11771v1  
 
 #### Abstract
-Multimodal Emotional Support Conversation (MESC) aims to alleviate emotional issues by generating supportive and context-aware responses tailored to the client. Cognitive schema theory suggests that emotional issues are usually shaped by influential past events, significant people, and their interac...
+IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC...
 
 ---
 
-### 22. [LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](https://arxiv.org/abs/2612.09853v1)
+### 16. [LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG](https://arxiv.org/abs/2612.12564v1)
 
-**Authors**: Wei Wu, Yuwei Wu, Xiaomeng Fan, Mingyang Gao, Chunbai Wu, Zhi Gao, Che Sun  
+**Authors**: Chuhong Xu, Bo Su, Ziyao Chen, Ruiyang Xu, Shimeng Dai, Xinyu Qiu  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 23.0  
-**Type**: new  
-**ArXiv ID**: 2612.09853v1  
-
-#### Abstract
-Knowledge editing (KE) aims to update knowledge according to new facts in large language models (LLMs) while preserving unrelated knowledge. Existing KE methods exhibit limited portability, highlighting a bottleneck in multi-hop reasoning that involves combining edited facts with pre-existing knowle...
-
----
-
-### 23. [RECAST: Context-Aware Forecast Revision via Large Language Models](https://arxiv.org/abs/2612.09949v1)
-
-**Authors**: Xiyuan Zhang, Boran Han, Zhen Han, Abdul Fatir Ansari, Andreas Auer, Rui Wang, Mononito Goswami, Alexander Zhang, Hao Wang, Michael Bohlke-Schneider, Bernie Wang  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 23.0  
-**Type**: new  
-**ArXiv ID**: 2612.09949v1  
-
-#### Abstract
-Multimodal time series forecasting requires jointly reasoning over numerical history and textual context. Existing time series foundation models (TSFMs) provide numerical precision but ignore text, while large language models (LLMs) understand context but struggle with numerical accuracy. We conduct...
-
----
-
-### 24. [Folio: Retractable Nogoods and Shared Lemmas for Multi-Branch LLM Reasoning](https://arxiv.org/abs/2612.10848v1)
-
-**Authors**: Jiahao Luo, Wenhao Xie, Shan Wang, Ruichen Pan, Tianyu Cheng  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
 **Score**: 21.5  
 **Type**: new  
-**ArXiv ID**: 2612.10848v1  
+**ArXiv ID**: 2612.12564v1  
 
 #### Abstract
-Multi-branch test-time search can turn a verified contradiction into a nogood, a set of claims that cannot hold together, and prune every branch that repeats it. Such pruning is permanent even when a fallible verifier produced the nogood, it learns only from failures, and matching every nogood again...
+In retrieval-augmented generation, cached answers and model-written notes can serve queries after source withdrawal. Large language model (LLM) memory writing changes which retrieved claims survive this withdrawal and what recovery must remove. We compare memory transformations and writer models on ...
 
 ---
 
-### 25. [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Mmultilingual Models Using Parameter-Efficient Training](https://arxiv.org/abs/2612.10975v1)
+### 17. [PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection](https://arxiv.org/abs/2612.12989v1)
 
-**Authors**: Tiberiu Boros, Radu Chivereanu  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Authors**: Konstantinos Sgouras, \.Ismail Emir Y\"uksel, Harsh Songara, F. Nisa Bostanc{\i}, Konstantina Koliogeorgi, Nika Mansouri Ghiasi, Ataberk Olgun, Konstantinos Kanellopoulos, Onur Mutlu  
+**Category**: cs.AR  
+**Published**: 2026-12-09  
 **Score**: 15.0  
 **Type**: new  
-**ArXiv ID**: 2612.10975v1  
+**ArXiv ID**: 2612.12989v1  
 
 #### Abstract
-This paper revisits raw text processing to Universal Dependencies (UD) by evaluating DeBERTa-v3-large combined with parameter-efficient fine-tuning (PEFT). We implement an end-to-end pipeline, featuring a custom tokenizer, POS tagger, lemmatizer, and a biaffine dependency parser-enhanced by adapter ...
+Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose arithmetic incurs high latency: carry propaga...
 
 ---
 
-### 26. [SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi](https://arxiv.org/abs/2612.11651v1)
+### 18. [Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings](https://arxiv.org/abs/2612.13575v1)
 
-**Authors**: Mubashir Ali Jamali, Danish Mahdi  
+**Authors**: David Tarjan  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
+**Score**: 14.5  
+**Type**: new  
+**ArXiv ID**: 2612.13575v1  
+
+#### Abstract
+The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensively studied. Among these, the work on adding embeddings to modern LLM architect...
+
+---
+
+### 19. [Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable](https://arxiv.org/abs/2612.13280v1)
+
+**Authors**: Emily Cheyne  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
 **Score**: 14.0  
 **Type**: new  
-**ArXiv ID**: 2612.11651v1  
+**ArXiv ID**: 2612.13280v1  
 
 #### Abstract
-SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to fr...
+US states publish early learning standards for preschool children largely as PDFs, each formatted differently, so they are unavailable as structured data. We describe a deployed LLM pipeline that converts these documents into one schema. The hardest part is the hierarchy: a standard only makes sense...
 
 ---
 
-### 27. [Socio-Technical Alignment of Language Models and Society](https://arxiv.org/abs/2612.08754v1)
+### 20. [Can Large Language Models Pilot UAVs? A Capability-Boundary Study](https://arxiv.org/abs/2612.11870v1)
 
-**Authors**: Arnav Arora  
-**Category**: cs.CL  
-**Published**: 2026-12-08  
+**Authors**: Amara Dinesh Kumar, Naga Sai Priyanka Mallavolu, Amara Pavan Kumar  
+**Category**: cs.AI  
+**Published**: 2026-12-09  
 **Score**: 13.0  
 **Type**: new  
-**ArXiv ID**: 2612.08754v1  
+**ArXiv ID**: 2612.11870v1  
 
 #### Abstract
-Language models now mediate how hundreds of millions of people search, write, and learn, yet they routinely misjudge what a given person, in a given context, would consider appropriate. Making a model behave as people expect is the problem of alignment, and its hardest part is that expectations are ...
+Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection, powerl...
 
 ---
 
-### 28. [JudgeFolio: Weighting LLM Judges Like a Portfolio with Training Priors Across Labeling Budgets](https://arxiv.org/abs/2612.10937v1)
+### 21. [GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents](https://arxiv.org/abs/2612.12439v1)
 
-**Authors**: Chao Li, Yong Guan, Yingying Yu, Zhiyang Wang  
+**Authors**: Pengfeng Song, Yanan Gao  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
 **Score**: 13.0  
 **Type**: new  
-**ArXiv ID**: 2612.10937v1  
+**ArXiv ID**: 2612.12439v1  
 
 #### Abstract
-LLM judges that label items in place of human annotators are usually weighted equally, or by their accuracy on a few hand-labeled items. We cast judge weighting as a portfolio problem. Each judge is an asset whose return on an item is its correctness (1 or 0) minus the chance level. We propose Judge...
+Constrained by memory, Internet of Things (IoT) edge hubs and smart home gateways typically host a single 2B-4B small language model (SLM) process for both interactive queries and background memory maintenance. This setting faces three bottlenecks: compact models drop details and conflate permanent ...
 
 ---
 
-### 29. [FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality](https://arxiv.org/abs/2612.08550v1)
+### 22. [Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening](https://arxiv.org/abs/2612.12757v1)
 
-**Authors**: Tianshi Cai, Zimu Wang, Xueqing Peng, Sophia Ananiadou, Jiahuan Pei  
+**Authors**: Guangyu Cao, Zhiyuan Huang, Xian Gao, Zhiyue Xu, Ke Wang, Houxing Ren, Shuaibing Wan, Shijie Wang, Mingjie Zhan, Xuyao Zhang  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
-**Score**: 12.0  
+**Published**: 2026-12-09  
+**Score**: 12.5  
 **Type**: new  
-**ArXiv ID**: 2612.08550v1  
+**ArXiv ID**: 2612.12757v1  
 
 #### Abstract
-LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive t...
+In interview scenarios, sensitive or guarded information is rarely elicited by a single question. Instead, it requires tracking the respondent's perspective, following implications, noticing contradictions, and deciding when to probe, wait, or redirect. Existing evaluations of LLMs as interviewers p...
 
 ---
 
-### 30. [When Evidence Metrics Disagree? Controlled Evaluation of Budgeted Multi-Hop Question Answering](https://arxiv.org/abs/2612.09880v1)
+### 23. [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](https://arxiv.org/abs/2612.12385v1)
 
-**Authors**: Cheng Shen, Tianyi Zhou,  Aniri, Jinhe Bi, Peng Li, Zijun Jia  
+**Authors**: Yucheng Zhang, Yuhang Zhou, Bo Peng, Yifan Wu, Zhuokai Zhao, Serena Li, Bruno Ribeiro, Lizhu Zhang, Mingyi Wang  
 **Category**: cs.CL  
-**Published**: 2026-12-08  
+**Published**: 2026-12-09  
 **Score**: 12.0  
 **Type**: new  
-**ArXiv ID**: 2612.09880v1  
+**ArXiv ID**: 2612.12385v1  
 
 #### Abstract
-A multi-hop question answering system can retrieve the right article yet omit the passage that supports the answer. Under a tight evidence budget, therefore, an article hit alone tells us little about what the reader actually saw or how it responded. To address this gap, we introduce the Controlled ...
+Looped language models (LoopLMs) increase effective depth by repeatedly applying shared Transformer blocks, offering a parameter-efficient approach to reasoning. While knowledge distillation provides a promising way for further enhancing their reasoning capabilities, conventional distillation does n...
+
+---
+
+### 24. [Who Translated the Buddha's Word? TripitakaBench: Attributing, Dating, and Classifying a Millennium of Chinese Sutras](https://arxiv.org/abs/2612.12664v1)
+
+**Authors**: Tianlin Zhang, Pei Quan  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 12.0  
+**Type**: new  
+**ArXiv ID**: 2612.12664v1  
+
+#### Abstract
+Chinese Buddhist scriptures preserve centuries of cross-cultural translation, but digitization alone does not provide a controlled basis for natural language processing (NLP) evaluation. We introduce TripitakaBench, a unified benchmark of 5,413 paragraphs from 1,010 sutras of the Taisho canon for tr...
+
+---
+
+### 25. [Self-Guided Unsupervised Contrastive Learning for Extreme Zero-Shot Text Classification](https://arxiv.org/abs/2612.12803v1)
+
+**Authors**: Quang Anh Nguyen, Nadi Tomeh, Mustapha Lebbah, Thierry Charnois, Hanene Azzag  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 12.0  
+**Type**: new  
+**ArXiv ID**: 2612.12803v1  
+
+#### Abstract
+Extreme zero-shot multi-label text classification (ZXMTC) is the task of retrieving relevant labels from extremely large label spaces without any annotated document-label pairs. Prior work mainly relies on lexical matching or self-supervised contrastive learning, which can depend on shallow lexical ...
+
+---
+
+### 26. [Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph](https://arxiv.org/abs/2612.12206v1)
+
+**Authors**: Ping Chen, Chengtao Lin, Wei Ding  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 11.5  
+**Type**: new  
+**ArXiv ID**: 2612.12206v1  
+
+#### Abstract
+Finite-corpus language modeling offers an opportunity to make local generation constraints explicit rather than learn them entirely through model parameters. We integrate Token-Merged Graphs (TMGs), deterministic transition memories that merge all occurrences of a token and retain attested directed ...
+
+---
+
+### 27. [ReCAT: Recalibrating LLM Confidence on African-Language Tasks](https://arxiv.org/abs/2612.12449v1)
+
+**Authors**: Bonaventure F. P. Dossou, Fr\'ejus Laleye, Mame Diarra Toure  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 11.5  
+**Type**: new  
+**ArXiv ID**: 2612.12449v1  
+
+#### Abstract
+Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages. We introduce \textsc{ReCAT} (Recalibrating LLM Confidence on African-Language Tasks), a Bayesia...
+
+---
+
+### 28. [Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents](https://arxiv.org/abs/2612.12515v1)
+
+**Authors**: Shi Chen, Hayato Aida, Makoto Morinaga, Kosuke Arima  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 11.5  
+**Type**: new  
+**ArXiv ID**: 2612.12515v1  
+
+#### Abstract
+We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts and two-page spreads, a very large mixed character set, and handwriting make Japanese documents a...
+
+---
+
+### 29. [Coreference Signals in Pretrained Language Model Attention](https://arxiv.org/abs/2612.11810v1)
+
+**Authors**: Michal Podstawski  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 11.0  
+**Type**: new  
+**ArXiv ID**: 2612.11810v1  
+
+#### Abstract
+Coreference can be read from frozen language models through pooled span representations or through attention between mentions. We ask whether attention adds to span representations, in models with up to 7B parameters. We train mention-ranking probes on hidden states, on the pairwise attention featur...
+
+---
+
+### 30. [Label-Free Crosslingual Alignment for Visual Question Answering](https://arxiv.org/abs/2612.12195v1)
+
+**Authors**: Michael Ginn, Woojeh Chung, Shamik Roy, Tanya Shourya, Rashmi Gangadharaiah  
+**Category**: cs.CL  
+**Published**: 2026-12-09  
+**Score**: 11.0  
+**Type**: new  
+**ArXiv ID**: 2612.12195v1  
+
+#### Abstract
+Vision-language models show crosslingual disparities on visual question answering (VQA) tasks, even when the model is allowed to reason in a high-resource language like English. We find that these disparities are largely predicted by differences in hidden-state representations of image tokens when c...
 
 ---
 
