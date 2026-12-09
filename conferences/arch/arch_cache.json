@@ -1,54 +1,31 @@
 {
   "name": "arch",
   "conference": "Computer Architecture",
-  "last_updated": "2026-11-26T16:21:02.982524+00:00",
-  "paper_count": 2,
+  "last_updated": "2026-12-09T19:55:52.430465+00:00",
+  "paper_count": 1,
   "papers": [
     {
-      "forum_id": "2611.33406",
+      "forum_id": "2612.10988",
       "paper_number": -1,
-      "title": "WADJET: Whole-Job Authorization and Dispatch for Job Execution Trust on FPGA System-on-Chip Accelerators",
+      "title": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
       "authors": [
-        "Mohamed El-Hadedy"
+        "Savitha Viswanadh Kandala, Rajashekar Reddy Chinthalapani, Supun Kuruppu, Aditya Anirudh Jonnalagadda, Ambuj Varshney"
       ],
       "keywords": [
         "cs.AR",
         "MICRO"
       ],
-      "abstract": "arXiv:2611.33406v1 Announce Type: new \nAbstract: On an FPGA system-on-chip, the software that submits work to an accelerator also decides what the accelerator does. It writes the registers one by one, and the hardware runs whatever it finds, so faulty or compromised software can change one address or resend a job. Existing protections decide who may reach an accelerator or keep its data safe. Deciding whether one job was approved and is still unused takes three things in one place: the only way to the accelerator, the whole job held back until checked, and a record of used approvals. WADJET puts the three in one gate in FPGA logic. A separate authority encrypts and authenticates each approved job, with a sequence number, using Ascon-AEAD128. The gate verifies the whole job before releasing",
-      "pdf_link": "https://arxiv.org/pdf/2611.33406.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.33406",
-      "submission_date": "2026-11-26T05:00:00+00:00",
+      "abstract": "arXiv:2612.10988v2 Announce Type: replace \nAbstract: Modern wearable devices and home appliances increasingly incorporate display screens to visualize information. These displays are driven by a graphics engine on the device's microcontroller (MCU), which primarily render the visual outputs. However, this hardware sits idle whenever the screen is off or static, which accounts for most of the device's runtime. We argue that this hardware can be repurposed to serve as an accelerator for processing tasks such as deep learning (DL) inference. Although desktop and mobile GPUs are widely used for computations, repurposing MCU graphics engines (GEs) for such workloads is, to our knowledge, unexplored.\n  To address this, we characterise five GEs on four commodity MCUs and demonstrate how their dra",
+      "pdf_link": "https://arxiv.org/pdf/2612.10988.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.10988",
+      "submission_date": "2026-12-09T05:00:00+00:00",
       "conference": "MICRO",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 64.0,
-      "updated_at": "2026-11-26T16:21:02.979259+00:00"
-    },
-    {
-      "forum_id": "2611.33346",
-      "paper_number": -1,
-      "title": "NEVA: Natural-Language Co-Evolution and Validation of Microarchitectures",
-      "authors": [
-        "Khoi Le, Sayanti Jana, Matthew DeLorenzo, Jeyavijayan Rajendran, Paul Gratz"
-      ],
-      "keywords": [
-        "cs.AR",
-        "MICRO"
-      ],
-      "abstract": "arXiv:2611.33346v1 Announce Type: new \nAbstract: Recent large language model (LLM)-guided evolutionary approaches have demonstrated the potential to automate microarchitectural design exploration. However, existing approaches primarily evolve C++ simulator code rather than reasoning directly about the microarchitectural designs it represents. As C++ code embodies hardware designs with several layers of abstraction, evolving it directly forces LLMs to reason through implementation details rather than the actual architectural mechanisms, hardware state, and decision rules that define a microarchitectural design. To this end, we propose NEVA, an LLM-guided methodology that generates new microarchitectural policies by extracting, integrating and adapting architectural concepts from published r",
-      "pdf_link": "https://arxiv.org/pdf/2611.33346.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.33346",
-      "submission_date": "2026-11-26T05:00:00+00:00",
-      "conference": "MICRO",
-      "source": "arxiv",
-      "average_rating": null,
-      "rating_count": 0,
-      "ratings": [],
-      "score": 1.5,
-      "updated_at": "2026-11-26T16:21:02.979241+00:00"
+      "score": 11.0,
+      "updated_at": "2026-12-09T19:55:52.427673+00:00"
     }
   ]
 }

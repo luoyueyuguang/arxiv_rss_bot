@@ -1,13 +1,12 @@
 # Computer Architecture Papers
 
-- **Last Updated**: 2026-12-02 01:08:26 UTC
-- **Total Filtered Papers**: 2
-- **Displaying**: 2 (arxiv: 2)
+- **Last Updated**: 2026-12-09 19:55:52 UTC
+- **Total Filtered Papers**: 1
+- **Displaying**: 1 (arxiv: 1)
 - **Papers with Ratings**: 0
 - **Lookback**: 7 days
 
 
 | # | Title | Source | Score |
 | --- | --- | --- | --- |
-| 1 | [WADJET: Whole-Job Authorization and Dispatch for Job Execution Trust on FPGA System-on-Chip Accelerators](https://arxiv.org/abs/2611.33406) | `ARXIV` | 64.0 |
-| 2 | [NEVA: Natural-Language Co-Evolution and Validation of Microarchitectures](https://arxiv.org/abs/2611.33346) | `ARXIV` | 1.5 |
+| 1 | [Repurposing Microcontroller Graphics Engines for Deep Learning Inference](https://arxiv.org/abs/2612.10988) | `ARXIV` | 11.0 |

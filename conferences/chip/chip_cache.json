@@ -1,146 +1,169 @@
 {
   "name": "chip",
   "conference": "Chip Design / EDA",
-  "last_updated": "2026-11-26T16:21:16.633542+00:00",
-  "paper_count": 6,
+  "last_updated": "2026-12-09T19:56:07.527767+00:00",
+  "paper_count": 7,
   "papers": [
     {
-      "forum_id": "2611.31876",
+      "forum_id": "2607.09742",
       "paper_number": -1,
-      "title": "AgentDRC: Multi-Agent Algorithms for Spatially-Aware Automated DRC Correction",
+      "title": "Chiplet3D: Performance- and Thermal-Aware Floorplanning for 3D Chiplet Design",
       "authors": [
-        "Pengju Liu (Katie), Nuo Xu (Katie), Winson Chen (Katie), Peijun Li (Katie),  Yang (Katie),  Zhao, Yu Cao, Caiwen Ding"
+        "Shuo Ren, Libo Shen, Yaohui Han, Mengjia Dai, Peiyi Han, Rongliang Fu, Junying Huang, Bei Yu, Tsung-Yi Ho"
       ],
       "keywords": [
         "cs.AR",
         "DATE"
       ],
-      "abstract": "arXiv:2611.31876v2 Announce Type: replace \nAbstract: Design Rule Checking (DRC) error fixing remains a time-consuming bottleneck in physical design, often requiring manual intervention despite advanced EDA optimizations. Existing LLM-agent approaches fall short due to redundant contextual shapes, limited spatial reasoning over raw coordinates, and inefficient flat layout representations. We propose AgentDRC, which formulates iterative DRC correction as a multi-agent algorithm and introduces a spatial-aware verification and correction algorithm that reconstructs structured spatial relations among critical shapes and validates fixes through geometric and semantic constraint checking. The system coordinates four specialized agents to perceive multi-level, multi-modal geometric features, filte",
-      "pdf_link": "https://arxiv.org/pdf/2611.31876.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.31876",
-      "submission_date": "2026-11-26T05:00:00+00:00",
+      "abstract": "arXiv:2607.09742v2 Announce Type: replace \nAbstract: 3D chiplet integration brings communicating components closer together, but concentrates power within a limited footprint and complicates heat removal. Thermal-aware floorplanning commonly balances wirelength and temperature, although shorter total wirelength does not necessarily reduce workload runtime: performance depends on which communications delay computation and result aggregation. We present Chiplet3D, a 3D chiplet floorplanning framework that jointly targets workload completion time and peak temperature. For a fixed system, workload and mapping, it optimises chiplet positions, die assignments and orientations. A program-order performance model, calibrated once per instance from a single profiling run, predicts completion time fr",
+      "pdf_link": "https://arxiv.org/pdf/2607.09742.pdf",
+      "forum_link": "https://arxiv.org/abs/2607.09742",
+      "submission_date": "2026-12-09T05:00:00+00:00",
       "conference": "DATE",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 14.0,
-      "updated_at": "2026-11-26T16:21:16.630531+00:00"
+      "score": 67.5,
+      "updated_at": "2026-12-09T19:56:07.523561+00:00"
     },
     {
-      "forum_id": "2611.33973",
+      "forum_id": "2610.24231",
       "paper_number": -1,
-      "title": "Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation",
+      "title": "LoopHIL: Looping Hardware into LLM-assisted Agents for Wireless Embedded Systems",
       "authors": [
-        "Musa Tur Farazi, Md Nasir Uddin, Soumik Bhattacharjee, Tishna Sabrina, Chowdhury Mohammad Rakin Haider"
+        "Dhairya Shah, Spanddhana Sara, Savitha Viswanadh Kandala, Ambuj Varshney"
       ],
       "keywords": [
         "cs.AR",
         "DATE"
       ],
-      "abstract": "arXiv:2611.33973v1 Announce Type: cross \nAbstract: Open-weight large language models (LLMs) for register-transfer level (RTL) design are usually improved by fine-tuning on curated Verilog corpora, which needs large sets of verified designs and GPU training. We present Kolpona, an agentic framework that improves such models without gradient training. Its first component is neuron programming, a new form of weight-space programming (WSP) that writes single neurons in closed form into the weights to remove failure habits found on practice tasks, and keeps each edit only when testbench results on fresh tasks favour it. At inference time, tool-using agents propose designs, and a label-free selection stage delivers one design per task from the specification, the candidates and their simulations ",
-      "pdf_link": "https://arxiv.org/pdf/2611.33973.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.33973",
-      "submission_date": "2026-11-26T05:00:00+00:00",
+      "abstract": "arXiv:2610.24231v2 Announce Type: replace-cross \nAbstract: Large language model agents are widely used for software development and debugging, but their adoption in embedded systems, especially for wireless tasks, remains limited. This is because embedded development requires hardware-in-the-loop testing and debugging. Agents cannot directly observe the spectrum and timing signals, or measure power, so they cannot verify wireless link functionality. Currently, human engineers perform this verification. We systematically evaluate whether such agents can establish wireless links when provided with hardware access and debug instruments. We introduce LoopHIL, a harness that lets agents control a multi-device radio bench, monitor it with a spectrum analyzer, logic analyzer, and power meter, and",
+      "pdf_link": "https://arxiv.org/pdf/2610.24231.pdf",
+      "forum_link": "https://arxiv.org/abs/2610.24231",
+      "submission_date": "2026-12-09T05:00:00+00:00",
       "conference": "DATE",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 3.5,
-      "updated_at": "2026-11-26T16:21:16.630405+00:00"
+      "score": 5.5,
+      "updated_at": "2026-12-09T19:56:07.523798+00:00"
     },
     {
-      "forum_id": "2611.33406",
+      "forum_id": "2611.00104",
       "paper_number": -1,
-      "title": "WADJET: Whole-Job Authorization and Dispatch for Job Execution Trust on FPGA System-on-Chip Accelerators",
+      "title": "SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers",
       "authors": [
-        "Mohamed El-Hadedy"
+        "Ho Fung Tsoi, Kam Wai Lai, Dylan Sheldon Rankin"
+      ],
+      "keywords": [
+        "cs.AR",
+        "DATE"
+      ],
+      "abstract": "arXiv:2611.00104v2 Announce Type: replace-cross \nAbstract: Cluster counting ($dN/dx$) measures discrete ionization occurrences along a charged particle track traversing a gaseous medium and is currently being proposed to serve particle identification (PID) in next-generation drift chambers, as it is expected to offer higher separation power than the traditional approach based on the ionization energy loss measurement ($dE/dx$), which has intrinsically larger statistical fluctuations. However, measuring $dN/dx$ in drift chambers proposed for future colliders requires high-resolution waveforms, which result in very large data rates. Running the reconstruction at the edge would drastically reduce the bandwidth required to transmit data off the detector. In this paper, we introduce SpikePID, a",
+      "pdf_link": "https://arxiv.org/pdf/2611.00104.pdf",
+      "forum_link": "https://arxiv.org/abs/2611.00104",
+      "submission_date": "2026-12-09T05:00:00+00:00",
+      "conference": "DATE",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 2.0,
+      "updated_at": "2026-12-09T19:56:07.523837+00:00"
+    },
+    {
+      "forum_id": "2612.12488",
+      "paper_number": -1,
+      "title": "XDOTP16: A Packed-INT16 Dot-Product Custom Instruction for a Five-Stage RISC-V Pipeline on a Zynq UltraScale+ FPGA",
+      "authors": [
+        "Yu-Chen Chao, Chi-Chia Tseng, How-Rern Lin"
       ],
       "keywords": [
         "cs.AR",
         "FPGA"
       ],
-      "abstract": "arXiv:2611.33406v1 Announce Type: new \nAbstract: On an FPGA system-on-chip, the software that submits work to an accelerator also decides what the accelerator does. It writes the registers one by one, and the hardware runs whatever it finds, so faulty or compromised software can change one address or resend a job. Existing protections decide who may reach an accelerator or keep its data safe. Deciding whether one job was approved and is still unused takes three things in one place: the only way to the accelerator, the whole job held back until checked, and a record of used approvals. WADJET puts the three in one gate in FPGA logic. A separate authority encrypts and authenticates each approved job, with a sequence number, using Ascon-AEAD128. The gate verifies the whole job before releasing",
-      "pdf_link": "https://arxiv.org/pdf/2611.33406.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.33406",
-      "submission_date": "2026-11-26T05:00:00+00:00",
+      "abstract": "arXiv:2612.12488v1 Announce Type: new \nAbstract: This paper presents XDOTP16, a custom RISC-V instruction that computes the dot product of two packed pairs of signed 16-bit integers, and its integration into a five-stage pipelined processor that implements a subset of RV32I on a Zynq UltraScale+ FPGA (PYNQ-ZU). The operation itself matches the existing CORE-V instruction cv.dotsp.h, which we found only after implementation; the contribution is an end-to-end, measured integration into a small core. XDOTP16 is an R-type instruction in the custom-0 opcode space that executes in a single cycle in the EX stage on two DSP48E2 slices; the existing forwarding and hazard logic is reused without modification. The core also supports the Zbb bit-manipulation extension and the MUL instruction of RV32M.",
+      "pdf_link": "https://arxiv.org/pdf/2612.12488.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.12488",
+      "submission_date": "2026-12-09T05:00:00+00:00",
       "conference": "FPGA",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 2.5,
-      "updated_at": "2026-11-26T16:21:16.630118+00:00"
+      "score": 1.5,
+      "updated_at": "2026-12-09T19:56:07.522883+00:00"
     },
     {
-      "forum_id": "2607.14747",
+      "forum_id": "2612.12701",
       "paper_number": -1,
-      "title": "Toward Energy-Efficient and Low-Power Arrhythmia Detection for Wearable Devices",
+      "title": "Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs",
       "authors": [
-        "Floriaan Bulten, Yawar Rasheed, Arlene John, Vincenzo Stoico, Ghayoor Gillani"
-      ],
-      "keywords": [
-        "cs.AR",
-        "DATE"
-      ],
-      "abstract": "arXiv:2607.14747v2 Announce Type: replace \nAbstract: Cardiovascular diseases are the leading cause of death worldwide, and conditions such as arrhythmia often require long-term monitoring for effective detection and diagnosis. However, current wearable monitoring devices are bulky, uncomfortable, and typically rely on clinicians to manually evaluate electrocardiograms (ECGs). While Deep Learning (DL) algorithms have shown superior performance in arrhythmia detection and classification, their computational complexity coupled with high power consumption limit deployment in wearable devices. To address this challenge, this paper investigates the use of approximation techniques to reduce the power and energy consumption of DL architectures while maintaining acceptable classification performanc",
-      "pdf_link": "https://arxiv.org/pdf/2607.14747.pdf",
-      "forum_link": "https://arxiv.org/abs/2607.14747",
-      "submission_date": "2026-11-26T05:00:00+00:00",
-      "conference": "DATE",
-      "source": "arxiv",
-      "average_rating": null,
-      "rating_count": 0,
-      "ratings": [],
-      "score": 2.5,
-      "updated_at": "2026-11-26T16:21:16.630452+00:00"
-    },
-    {
-      "forum_id": "2611.32288",
-      "paper_number": -1,
-      "title": "Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks",
-      "authors": [
-        "Dimitrios Sekertzis, Giorgos Dimitrakopoulos"
+        "Kevin Jude Concessao, Unnikrishnan Cheramangalath"
       ],
       "keywords": [
         "cs.AR",
         "FPGA"
       ],
-      "abstract": "arXiv:2611.32288v2 Announce Type: replace \nAbstract: Spiking Neural Networks (SNNs) offer an attractive paradigm for energy-efficient AI inference, while their deployment on reconfigurable hardware enables application-specific acceleration without sacrificing model reprogrammability. However, realizing this potential on FPGAs is often severely constrained by the immense on-chip memory needed to store synaptic weights. Existing compression techniques reduce this storage requirement at the cost of weight precision or accuracy. This work presents a hybrid bit-level weight-storage scheme that trades BRAM capacity for FPGA logic resources while preserving the original weights unmodified. Selected weight bits are implemented using Look-Up Tables (LUTs), while the remaining bits are stored in BRA",
-      "pdf_link": "https://arxiv.org/pdf/2611.32288.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.32288",
-      "submission_date": "2026-11-26T05:00:00+00:00",
+      "abstract": "arXiv:2612.12701v1 Announce Type: new \nAbstract: Graph Neural Networks (GNNs) have been immensely successful in social network analytics, molecular property prediction, etc. However, GNN processing inherits the sparse, irregular memory access patterns that have affected graph analytics while interleaving dense neural network operations. Full-batch training uses the entire graph in every epoch, but is confronted by a large working set, graph irregularity, and off-chip memory traffic. To avoid the associated memory bandwidth wall, previous FPGA-based GNN training efforts resorted to sampling-based methods with carefully chosen hyperparameters for algorithm-architecture co-optimizations, to obtain scalability at the cost of stochastic approximation. This work presents an energy-efficient mult",
+      "pdf_link": "https://arxiv.org/pdf/2612.12701.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.12701",
+      "submission_date": "2026-12-09T05:00:00+00:00",
       "conference": "FPGA",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 2.5,
-      "updated_at": "2026-11-26T16:21:16.630574+00:00"
+      "score": 1.5,
+      "updated_at": "2026-12-09T19:56:07.522949+00:00"
     },
     {
-      "forum_id": "2603.18066",
+      "forum_id": "2612.13340",
       "paper_number": -1,
-      "title": "Predictive Coding Implemented as a Hardware Substrate Computes Gradients faster than Backpropagation",
+      "title": "FPGAI: Executable Tensor Contracts for Architecture-Aware FPGA Compilation, Separating Source Conformance from Hardware Realization",
       "authors": [
-        "Timothy Oh"
+        "Umut Can Altin, Marcel van Gerven"
       ],
       "keywords": [
         "cs.AR",
         "DATE"
       ],
-      "abstract": "arXiv:2603.18066v3 Announce Type: replace-cross \nAbstract: Backpropagation has enabled modern deep learning but is difficult to realize as an online, fully distributed hardware system due to global error propagation, separate phases, and centralized memory. Predictive coding is an alternative learning algorithm with similar dynamics to backpropagation that arises from local prediction error dynamics. This paper shows that predictive coding can be instantiated as a discrete time digital hardware substrate, with local memory and computation, no instruction set architecture, and one physical core for each predictive-coding neuron. Each core stores its own activity and weights, communicates with the cores that it's connected to, and performs local gradient updates. By updating neuron cores con",
-      "pdf_link": "https://arxiv.org/pdf/2603.18066.pdf",
-      "forum_link": "https://arxiv.org/abs/2603.18066",
-      "submission_date": "2026-11-26T05:00:00+00:00",
+      "abstract": "arXiv:2612.13340v1 Announce Type: new \nAbstract: Mapping neural networks to field-programmable gate arrays (FPGAs) changes not only where computations execute, but also when intermediate values become available and how long they must be stored. This matters most when a tensor is shared by operators with different hardware mappings. We present FPGAI, an architecture-aware compiler that attaches executable contracts for tensor production, consumer access, and source memory lifetime to each operator's spatial and temporal mapping. Architectural choices are refined into generated C++ with observable memory operations, while the functional operator graph is preserved. We evaluate the contracts with an independent finite event interpreter, exact storage allocation references, and faults injected",
+      "pdf_link": "https://arxiv.org/pdf/2612.13340.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.13340",
+      "submission_date": "2026-12-09T05:00:00+00:00",
       "conference": "DATE",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 1.0,
-      "updated_at": "2026-11-26T16:21:16.630607+00:00"
+      "score": 1.5,
+      "updated_at": "2026-12-09T19:56:07.523243+00:00"
+    },
+    {
+      "forum_id": "2612.13618",
+      "paper_number": -1,
+      "title": "HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications",
+      "authors": [
+        "Jebacyril Arockiaraj, Haoyang Fan, Bhavesh Phundkar, Dhruv Parikh, Viktor Prasanna"
+      ],
+      "keywords": [
+        "cs.AR",
+        "FPGA"
+      ],
+      "abstract": "arXiv:2612.13618v1 Announce Type: new \nAbstract: Hyperdimensional computing (HDC) is a brain-inspired computing paradigm that performs element-wise operations over high-dimensional vectors, often using low-precision arithmetic. This makes it well-suited for FPGA acceleration. Existing HDC-FPGA frameworks lack either application-level composability or automatic hardware optimization. With composability, users can weave (construct) applications using reusable HDC operations, whereas with automatic optimization, the FPGA implementation is optimized without manual intervention. We present HyperWeave, a Python-to-FPGA framework in which users compose HDC applications from Python APIs. Each Python API maps to a parameterized HLS library function, while design-space exploration (DSE) automaticall",
+      "pdf_link": "https://arxiv.org/pdf/2612.13618.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.13618",
+      "submission_date": "2026-12-09T05:00:00+00:00",
+      "conference": "FPGA",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 1.5,
+      "updated_at": "2026-12-09T19:56:07.523342+00:00"
     }
   ]
 }
