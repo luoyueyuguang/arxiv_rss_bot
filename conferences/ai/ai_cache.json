@@ -1,8 +1,8 @@
 {
   "name": "ai",
   "conference": "AI / AI for Science",
-  "last_updated": "2026-12-09T19:56:38.988330+00:00",
-  "paper_count": 30,
+  "last_updated": "2026-12-10T21:57:00.405574+00:00",
+  "paper_count": 34,
   "papers": [
     {
       "forum_id": "mlr-icml25-1",
@@ -100,6 +100,29 @@
       "ratings": [],
       "score": 61.5,
       "updated_at": "2026-07-23T08:28:51.358970+00:00"
+    },
+    {
+      "forum_id": "2612.14701",
+      "paper_number": -1,
+      "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+      "authors": [
+        "Yuanchun Zhou, Hengshu Zhu, Hao Wang, Qingqing Long"
+      ],
+      "keywords": [
+        "cs.AI",
+        "AI for Science"
+      ],
+      "abstract": "arXiv:2612.14701v1 Announce Type: new \nAbstract: Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effectively to make new scientific discoveries\". Based on this background, the concept of AI-ready scientific data has emerged, aiming to address the key question of how AI models can use scientific data. In the agentic AI era, AI for Science (AI4S) applications further require scientific data to be autonomously discovered, understood, evaluated and traced by AI agents. This paper proposes the new concept",
+      "pdf_link": "https://arxiv.org/pdf/2612.14701.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.14701",
+      "submission_date": "2026-12-10T05:00:00+00:00",
+      "conference": "AI for Science",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 43.5,
+      "updated_at": "2026-12-10T21:56:30.321704+00:00"
     },
     {
       "forum_id": "mlr-icml25-52",
@@ -309,6 +332,29 @@
       "updated_at": "2026-08-14T07:42:18.885647+00:00"
     },
     {
+      "forum_id": "2612.14331",
+      "paper_number": -1,
+      "title": "Towards Autonomous Scientific Intelligence",
+      "authors": [
+        "Siqi Zhang, Xiaohong Liu, Zongbo Han, Yong Li, Jiangning Song, Guangyu Wang"
+      ],
+      "keywords": [
+        "cs.LG",
+        "AI for Science"
+      ],
+      "abstract": "arXiv:2612.14331v1 Announce Type: new \nAbstract: Scientific research seeks to uncover the underlying principles governing the natural world through observation, reasoning, hypothesis generation and empirical validation. Although artificial intelligence (AI) has substantially advanced scientific modelling, prediction and exploration, existing systems remain largely focused on predefined tasks and problem spaces, with limited capacity for open-ended scientific discovery. We argue that realizing the full potential of AI for Science (AI4S) requires advances in intelligence itself, towards greater generality, scientific capabilities approaching or surpassing human expertise, and increasing autonomy. To this end, we introduce Autonomous Scientific Intelligence (ASI) as a research paradigm for ad",
+      "pdf_link": "https://arxiv.org/pdf/2612.14331.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.14331",
+      "submission_date": "2026-12-10T05:00:00+00:00",
+      "conference": "AI for Science",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 13.5,
+      "updated_at": "2026-12-10T21:56:30.568878+00:00"
+    },
+    {
       "forum_id": "mlr-icml25-38",
       "paper_number": 38,
       "title": "Disentangling the Causes of Plasticity Loss in Neural Networks",
@@ -355,6 +401,29 @@
       "ratings": [],
       "score": 13.5,
       "updated_at": "2026-08-14T07:42:35.410607+00:00"
+    },
+    {
+      "forum_id": "2612.10495",
+      "paper_number": -1,
+      "title": "Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge",
+      "authors": [
+        "D\\'avid Kerekes, Eric Brune, Ritu Yadav, Rikard Vinge, Isabelle Wittmann, Valerio Marsocci, Yuru Jia, Conrad M. Albrecht, Andrea Nascetti"
+      ],
+      "keywords": [
+        "cs.LG",
+        "CVPR"
+      ],
+      "abstract": "arXiv:2612.10495v2 Announce Type: replace \nAbstract: We present the neural compression approach that won the Embed2Scale data challenge at CVPR 2025. Utilizing a set of foundation models (FMs), our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional vector, achieving an overall compression ratio of 7351:1. A simple autoencoder with a two-layer encoder fuses the embeddings of five pretrained geospatial FMs (CROMA, DOFA, Scale-MAE, Copernicus-FM, and Prithvi-EO-2.0). With the aid of NeuCo-Bench we demonstrate that our approach outperforms each individual FM. Fusing all embeddings performs on par with or better than fusing any subset, which makes fusion a robust strategy when neither the downstream tasks nor the relative p",
+      "pdf_link": "https://arxiv.org/pdf/2612.10495.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.10495",
+      "submission_date": "2026-12-10T05:00:00+00:00",
+      "conference": "CVPR",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 13.0,
+      "updated_at": "2026-12-10T21:56:30.581880+00:00"
     },
     {
       "forum_id": "mlr-icml25-49",
@@ -425,6 +494,29 @@
       "ratings": [],
       "score": 4.0,
       "updated_at": "2026-08-14T07:42:28.686169+00:00"
+    },
+    {
+      "forum_id": "2612.15445",
+      "paper_number": -1,
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "authors": [
+        "Yuxiao Qu, David Acuna, Jan Kautz, Ruslan Salakhutdinov, Aviral Kumar"
+      ],
+      "keywords": [
+        "cs.AI",
+        "ICML"
+      ],
+      "abstract": "arXiv:2612.15445v1 Announce Type: new \nAbstract: Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected dec",
+      "pdf_link": "https://arxiv.org/pdf/2612.15445.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.15445",
+      "submission_date": "2026-12-10T05:00:00+00:00",
+      "conference": "ICML",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 3.0,
+      "updated_at": "2026-12-10T21:56:30.324349+00:00"
     },
     {
       "forum_id": "mlr-icml25-4",
