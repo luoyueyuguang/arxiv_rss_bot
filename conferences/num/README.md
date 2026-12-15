@@ -1,6 +1,6 @@
 # Numerical Analysis / Scientific Computing Papers
 
-- **Last Updated**: 2026-12-02 01:09:13 UTC
+- **Last Updated**: 2026-12-15 00:28:14 UTC
 - **Total Filtered Papers**: 1
 - **Displaying**: 1 (arxiv: 1)
 - **Papers with Ratings**: 0
@@ -9,4 +9,4 @@
 
 | # | Title | Source | Score |
 | --- | --- | --- | --- |
-| 1 | [A fast tangential rational Krylov subspace method with randomized sketching for large Lyapunov matrix equations](https://arxiv.org/abs/2611.33684) | `ARXIV` | 34.0 |
+| 1 | [Numerical Analysis of Crank--Nicolson-Type Schemes for the Dissipative Rotating Gross--Pitaevskii Equation](https://arxiv.org/abs/2612.18386) | `ARXIV` | 2.5 |

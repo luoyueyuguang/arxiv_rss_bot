@@ -1,31 +1,31 @@
 {
   "name": "num",
   "conference": "Numerical Analysis / Scientific Computing",
-  "last_updated": "2026-11-26T16:21:50.571819+00:00",
+  "last_updated": "2026-12-15T00:28:14.925751+00:00",
   "paper_count": 1,
   "papers": [
     {
-      "forum_id": "2611.33684",
+      "forum_id": "2612.18386",
       "paper_number": -1,
-      "title": "A fast tangential rational Krylov subspace method with randomized sketching for large Lyapunov matrix equations",
+      "title": "Numerical Analysis of Crank--Nicolson-Type Schemes for the Dissipative Rotating Gross--Pitaevskii Equation",
       "authors": [
-        "Tianqi Zhang, Fei Xue"
+        "Xueqing Teng, Wei Liu, Xu Qian"
       ],
       "keywords": [
         "cs.NA",
-        "SIAM"
+        "numerical analysis"
       ],
-      "abstract": "arXiv:2611.33684v1 Announce Type: new \nAbstract: We propose a tangential rational Krylov subspace method augmented with randomized sketching for solving continuous-time Lyapunov equations $AX + XA^T + BB^T = 0$, where $A$ is large and sparse and $B$ has a rank much higher than one. Numerical solutions require high-dimensional rational Krylov subspaces (e.g., of dimensions up to $\\sim 1000$), leading to substantial computational cost and long runtime. Building on the adaptive strategies of [SIAM\\,J.\\,Matrix\\,Anal.\\,Appl., 35\\,(2014), pp.\\,476--498], which expand the subspace using the most relevant directions, we introduce several enhancements: selective orthogonalization of basis vectors and fast residual-norm estimation enabled by randomized sketching, and the option to use either adaptiv",
-      "pdf_link": "https://arxiv.org/pdf/2611.33684.pdf",
-      "forum_link": "https://arxiv.org/abs/2611.33684",
-      "submission_date": "2026-11-26T05:00:00+00:00",
-      "conference": "SIAM",
+      "abstract": "arXiv:2612.18386v1 Announce Type: new \nAbstract: The dissipative rotating Gross--Pitaevskii equation is an effective model for relaxation and vortex dynamics in finite-temperature Bose--Einstein condensates. Despite its widespread use in computational physics, structure-preserving discretizations and rigorous numerical analysis for its mass-conservative formulation remain limited, particularly in the presence of a globally defined, solution-dependent chemical potential. In this work, we rigorously analyze two Crank--Nicolson-type finite difference schemes in 2D. The fully implicit scheme exactly preserves mass and satisfies a discrete energy dissipation law. We establish its solvability and optimal $\\mathcal{O}(h^2+\\tau^2)$ error estimates in the discrete $L^2$ norm, and investigate its lo",
+      "pdf_link": "https://arxiv.org/pdf/2612.18386.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.18386",
+      "submission_date": "2026-12-14T05:00:00+00:00",
+      "conference": "numerical analysis",
       "source": "arxiv",
       "average_rating": null,
       "rating_count": 0,
       "ratings": [],
-      "score": 34.0,
-      "updated_at": "2026-11-26T16:21:50.569619+00:00"
+      "score": 2.5,
+      "updated_at": "2026-12-15T00:28:14.923240+00:00"
     }
   ]
 }
