@@ -9,289 +9,429 @@ You can click this to deploy yours
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/maydomine/arxiv_rss_bot)
 ## 📊 Statistics
 
-- **Last Updated**: 2026-12-17 12:14:28 UTC
-- **Total Papers Found**: 20
+- **Last Updated**: 2026-12-18 11:52:54 UTC
+- **Total Papers Found**: 30
 - **Categories Monitored**: cs.AI, cs.CL, cs.DC, cs.LG, cs.AR
 
 ## 📚 Recent Papers
 
-### 1. [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](https://arxiv.org/abs/2612.25814v1)
+### 1. [Forging Obstacles into Reasoning via Guided Exploration](https://arxiv.org/abs/2612.27975v1)
 
-**Authors**: Kerry Yi  
+**Authors**: Shuyang Jiang, Wei Liu, Peixian Chen, Weibo Gu, Xing Sun, Qiang Lin, Ya Zhang, Yanfeng Wang, Yu Wang  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 55.5  
+**Published**: 2026-12-18  
+**Score**: 62.0  
 **Type**: new  
-**ArXiv ID**: 2612.25814v1  
+**ArXiv ID**: 2612.27975v1  
 
 #### Abstract
-Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates ...
+Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups be- cause every attempt receives the same reward. Yet 89.1% of the failed prefixes we audited contain enough mathematical progress to identify a concrete intermediate subproblem. Building on this finding, we ...
 
 ---
 
-### 2. [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837v1)
+### 2. [LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding](https://arxiv.org/abs/2612.28261v1)
 
-**Authors**: Raghavendra Thakur, Bhavya Thakur  
+**Authors**: Leiquan Zheng, Yuan Liu  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 45.0  
+**Published**: 2026-12-18  
+**Score**: 55.0  
 **Type**: new  
-**ArXiv ID**: 2612.25837v1  
+**ArXiv ID**: 2612.28261v1  
 
 #### Abstract
-A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized traini...
+Self-speculative decoding accelerates LLM inference by using a lightweight draft model for generation and a target model for verification, where the draft model is constructed by a subset of the target model's layers, and the key challenge lies in layer configuration strategies. To address this chal...
 
 ---
 
-### 3. [Can LLMs Plan Without PDDL Post-Training?](https://arxiv.org/abs/2612.25471v1)
+### 3. [WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation](https://arxiv.org/abs/2612.28382v1)
 
-**Authors**: Augusto B. Corr\^ea, Alexander Tuisov, Alexander Shleyfman, Andr\'e G. Pereira  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 44.0  
+**Authors**: Dailiang Wen, Zhaocheng Lin, Yijun Liang, Zhaokai Liang  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 54.5  
 **Type**: new  
-**ArXiv ID**: 2612.25471v1  
+**ArXiv ID**: 2612.28382v1  
 
 #### Abstract
-In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-thought supervision and reinforcement learning as a later stage of their training....
+We present WorldSeek-Embedding-Mini (MINI), a 0.44B-parameter text-image embedding model whose weights occupy 196.2 MB on disk. MINI is trained with grid-native distillation, which treats the low-bit deployment format as the training space rather than a post-hoc compression target: the student is op...
 
 ---
 
-### 4. [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](https://arxiv.org/abs/2612.26032v1)
+### 4. [Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](https://arxiv.org/abs/2612.27983v1)
 
-**Authors**: Chihun Choi, Jungyoon Shin, Hyosu Kim, Sunjae Lee, Sangeun Oh  
+**Authors**: Minyoung Go, Taehyeong Park, MinJae Suh, Soeun Uhm, Jinkyu Lee, Yongjun Park  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 36.0  
+**Published**: 2026-12-18  
+**Score**: 46.5  
 **Type**: new  
-**ArXiv ID**: 2612.26032v1  
+**ArXiv ID**: 2612.27983v1  
 
 #### Abstract
-On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we measure 26.1-32.5 se...
+Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops...
 
 ---
 
-### 5. [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152v1)
+### 5. [Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding](https://arxiv.org/abs/2612.28647v1)
 
-**Authors**: Amal Alamri, Jiaming Cui  
+**Authors**: Junlong Li, Chao Hao, Zhengru Fang, Lap-Pui Chau, Yi Wang  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
+**Published**: 2026-12-18  
+**Score**: 43.5  
+**Type**: new  
+**ArXiv ID**: 2612.28647v1  
+
+#### Abstract
+Reinforcement learning for GUI grounding commonly relies on binary rewards that indicate whether a predicted click falls inside an annotated target region. Such rewards become uninformative when all rollouts in a group share the same outcome, and they also collapse near misses and distant errors int...
+
+---
+
+### 6. [Closed-Book Thinking: Cutting the Decoding Cost of Long-Context Reasoning with Notes](https://arxiv.org/abs/2612.28085v1)
+
+**Authors**: Pengyu Li, Zhitao Gao, Lingling Zhang, Guotao Liang, Jackie Zhao, Chen Zheng, Jun Liu  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 43.0  
+**Type**: new  
+**ArXiv ID**: 2612.28085v1  
+
+#### Abstract
+Long-context reasoning is expensive because every generated token reads the document's key-value (KV) cache, even after the model has found the facts it needs. Shortening the reply removes decoding steps, but every remaining step still reads the whole document. We introduce closed-book thinking, a r...
+
+---
+
+### 7. [GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements](https://arxiv.org/abs/2612.28293v1)
+
+**Authors**: Xinyi Zhou, Yi Li, Weiheng Li, Yipeng Wei, Hongda Li, Shuo Sun, Yajiao Wang, Yu Lei, Hongcheng Gao  
+**Category**: cs.AI  
+**Published**: 2026-12-18  
+**Score**: 42.5  
+**Type**: new  
+**ArXiv ID**: 2612.28293v1  
+
+#### Abstract
+Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, runtime behavior, and visual feedback consistent. As design requirements evolve, mechanics may be added, revised, or withdrawn, so verification needs to evolve with each version rath...
+
+---
+
+### 8. [Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News](https://arxiv.org/abs/2612.28186v1)
+
+**Authors**: Junfei Zhang, Jinzhi Liao, Hao Guo, Jiuyang Tang, Xiang Zhao  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 36.5  
+**Type**: new  
+**ArXiv ID**: 2612.28186v1  
+
+#### Abstract
+Multimodal misinformation increasingly takes the form of reframing rather than fabrication or mismatch: an authentic news image-text pair is minimally and jointly edited so both modalities support the same misleading narrative. The central harm lies not in cross-modal inconsistency but in the delibe...
+
+---
+
+### 9. [Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs](https://arxiv.org/abs/2612.27979v1)
+
+**Authors**: Byeongho Yu, Juncheol Shin, Eunhyeok Park  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 35.5  
+**Type**: new  
+**ArXiv ID**: 2612.27979v1  
+
+#### Abstract
+Hybrid LLMs reduce KV cache memory by replacing many attention layers with recurrent layers. However, their fixed-size recurrent states still occupy substantial memory and incur significant memory traffic from repeated reads and writes during decoding, especially at large batch sizes. Although these...
+
+---
+
+### 10. [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082v1)
+
+**Authors**: Whoi Ree Ha, Tackgeun You, Hwasup Lim  
+**Category**: cs.AI  
+**Published**: 2026-12-18  
+**Score**: 35.0  
+**Type**: new  
+**ArXiv ID**: 2612.28082v1  
+
+#### Abstract
+Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control. Identifying reusable computation across these iterations is difficult because reuse boundaries depend on model-specific attenti...
+
+---
+
+### 11. [Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning](https://arxiv.org/abs/2612.27998v1)
+
+**Authors**: Zehan Qi, Xiaoyu Fan, Wei Xu  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 34.5  
+**Type**: new  
+**ArXiv ID**: 2612.27998v1  
+
+#### Abstract
+Large language models (LLMs) have achieved strong performance on medical question answering, yet single-number accuracy obscures where they fail. We introduce a diagnostic framework that decomposes static medical QA into three complementary, operationally measured abilities: Knowledge, recognition o...
+
+---
+
+### 12. [COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning](https://arxiv.org/abs/2612.28357v1)
+
+**Authors**: Jinchang Zhang, Mingxuan Xia, Ziyi Weng, Gongsheng Yuan, Lei Feng, Zhen Zhu, Peng Lu, Haobo Wang  
+**Category**: cs.AI  
+**Published**: 2026-12-18  
 **Score**: 33.5  
 **Type**: new  
-**ArXiv ID**: 2612.25152v1  
+**ArXiv ID**: 2612.28357v1  
 
 #### Abstract
-Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoni...
+Step-level collaborative reasoning aims to improve the accuracy--cost trade-off by allowing a weak model to generate most reasoning steps while selectively invoking a stronger model. Existing approaches primarily determine \emph{when} to invoke the strong model and typically rely on direct step rege...
 
 ---
 
-### 6. [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](https://arxiv.org/abs/2612.27067v1)
+### 13. [HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis](https://arxiv.org/abs/2612.29280v1)
 
-**Authors**: Peter Sushko, Guang Yang, Mingqian Zheng, Shakti Senthil, Zixian Ma, Harsh Trivedi, Taylor Blanton, Taira Anderson, Ranjay Krishna, Noah A. Smith, Ashish Sabharwal, Pradeep Dasigi  
+**Authors**: Zhe Li, Wei Liu, Yongyi Wan, Hao Yan, Yanpeng Sun, Wei Tang  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
+**Published**: 2026-12-18  
 **Score**: 33.0  
 **Type**: new  
-**ArXiv ID**: 2612.27067v1  
+**ArXiv ID**: 2612.29280v1  
 
 #### Abstract
-Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture o...
+Multimodal sentiment analysis requires modeling not only individual language, acoustic, and visual cues, but also their interactions. Existing fusion models often compress these cues into a single representation, making it difficult to inspect whether a prediction is supported by unimodal evidence, ...
 
 ---
 
-### 7. [When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning](https://arxiv.org/abs/2612.26098v1)
+### 14. [Policy-Guided Latent Subgoal Learning for Hierarchical Offline Multi-Agent Goal-Conditioned Reinforcement Learning](https://arxiv.org/abs/2612.28626v1)
 
-**Authors**: Xiang Chen, Futao Su, Kong Wang, Yan Wu, Jiayi Chen  
+**Authors**: Shiyi Yang, Rongpeng Li, Niannian Wu, Kechen Meng, Zhifeng Zhao  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 31.5  
+**Published**: 2026-12-18  
+**Score**: 32.0  
 **Type**: new  
-**ArXiv ID**: 2612.26098v1  
+**ArXiv ID**: 2612.28626v1  
 
 #### Abstract
-A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attempt still matter? We compare an incorrect attempt on the same problem with an equally long attempt on another problem. On 63 MATH development questions, a ...
+Hierarchical goal-conditioned reinforcement learning (GCRL) methods such as HIQL address long horizons through high-level subgoal selection and low-level action execution. Nevertheless, HIQL-CTDE, a hierarchical extension to offline cooperative multi-agent learning under centralized training with de...
 
 ---
 
-### 8. [Studying Mathematical Reasoning through the Gadget Game](https://arxiv.org/abs/2612.26859v1)
+### 15. [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](https://arxiv.org/abs/2612.28874v1)
 
-**Authors**: Jonas Bayer, Jacob Loader, Katherine M. Collins, Josephine Lee, Samuel Cheyette, Tracey Mills, Simon Frieder, Adrian Weller, Joshua B. Tenenbaum, W. T. Gowers  
+**Authors**: Yi Liu, Shukun Li, Zhongliang Zhou, Tian Pan, Lin Li, Zefeng Wang, Yitao Tan, Shengbing Yang, Yanjie Lei, Anran Zhai, Pinquan He, Yunlong Jia, Zhengli Kang, Yihua Meng, Hao Wang, Ziyang Yang, Xi Sheng, Lixin Niu, Mao Miao, Yongzhan He, Hai Du, Peilong Wang, Zhenyu Hou, Dou Shen  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 31.0  
+**Published**: 2026-12-18  
+**Score**: 26.5  
 **Type**: new  
-**ArXiv ID**: 2612.26859v1  
+**ArXiv ID**: 2612.28874v1  
 
 #### Abstract
-Mathematicians regularly come up with multi-step solutions to difficult problems, formulating intermediate statements, deciding which ones to attempt to prove, and judging when to start, stop, or come back to a question. While critical to expert mathematical reasoning, such cognitive feats are not r...
+In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software paths use host proxy threads or GPU threads to build work-queue entries (WQEs) for a remote direct memory access (RDMA) network interface card (RNIC). The former re...
 
 ---
 
-### 9. [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](https://arxiv.org/abs/2612.27068v1)
+### 16. [Anchored by an Afterthought: Cross-Modal Numerical Anchoring in VLMs](https://arxiv.org/abs/2612.28088v1)
 
-**Authors**: Shihao Xu, Weiling Chen, Zhenlin Zhang, Xinying Zhang, Mingcong Zuo, He Hu, Yuqi Zhang, Yuting Yan, Haiyang Geng, Dongjie Tao, Minghao Wang  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 31.0  
-**Type**: new  
-**ArXiv ID**: 2612.27068v1  
-
-#### Abstract
-In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-...
-
----
-
-### 10. [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217v1)
-
-**Authors**: Xinyi Lin, Zheliang Wang, Lezhi Gu, Yuyang Zhang, Hang Yang, Alexander Vladimirov Papazov, Xianke Feng, Yuhao Xu, Shicheng Qiu, Na Li, Jia Liu, Nanshu Lu  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
+**Authors**: Taehyeon Park, Jeonghun Park, Youngjae Yu  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
 **Score**: 25.0  
 **Type**: new  
-**ArXiv ID**: 2612.25217v1  
+**ArXiv ID**: 2612.28088v1  
 
 #### Abstract
-Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-...
+When a vision-language model (VLM) is shown an irrelevant image containing a digit (the anchor image) alongside a numeric question, the model's numeric answer shifts toward that digit. This matters because multi-image inputs (retrieval-augmented QA, multi-screenshot analysis, VLM-as-judge) routinely...
 
 ---
 
-### 11. [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](https://arxiv.org/abs/2612.26617v1)
+### 17. [Streaming Contextual Biasing for On-Device Speech LLMs](https://arxiv.org/abs/2612.27663v1)
 
-**Authors**: Zhouyuan Xu, Chen Yang, Haoyang Zhao, Youquan He, Jiansheng Fan, Chen Wang  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 23.0  
+**Authors**: Mohammad Sadegh Rasooli, Chao-Wei Huang, Suwon Shon  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 24.5  
 **Type**: new  
-**ArXiv ID**: 2612.26617v1  
+**ArXiv ID**: 2612.27663v1  
 
 #### Abstract
-Computable structural digital assets of existing buildings provide a physical substrate for embodied-agent environments, physics-grounded world modeling, and lifecycle digital twins. Constructing these assets from scanned drawings remains largely manual because structural relations are distributed a...
+Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring prompt-based biasing to a small...
 
 ---
 
-### 12. [Recovering Tool Caches from Mutable Contexts via Projection Steering](https://arxiv.org/abs/2612.25827v1)
+### 18. [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474v1)
 
-**Authors**: Nuowei Liu, Lu Wang, Hang Dong, Bo Qiao, Chaoyun Zhang, Fangkai Yang, Pu Zhao, Si Qin, Mingzheng Li, Zhengxin Zeng, Ruiheng Chang, Weihao Han, Yuefeng Zhan, Hao Sun, Weiwei Deng, Yuanbin Wu, Qingwei Lin, Saravan Rajmohan, Qi Zhang  
+**Authors**: Martin Kr\"uger, David Exler, Markus Reischl, Mark Schutera  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 23.5  
+**Type**: new  
+**ArXiv ID**: 2612.27474v1  
+
+#### Abstract
+Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and writing the weights of neural networks. This new paradigm opens new options in the field of deep learning. Wh...
+
+---
+
+### 19. [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415v1)
+
+**Authors**: Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 23.5  
+**Type**: new  
+**ArXiv ID**: 2612.29415v1  
+
+#### Abstract
+Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds ...
+
+---
+
+### 20. [Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies](https://arxiv.org/abs/2612.28806v1)
+
+**Authors**: Xuefeng Wang, Xinyi Tang, Lei Zhang  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
+**Published**: 2026-12-18  
+**Score**: 22.5  
+**Type**: new  
+**ArXiv ID**: 2612.28806v1  
+
+#### Abstract
+Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over ...
+
+---
+
+### 21. [MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management](https://arxiv.org/abs/2612.29028v1)
+
+**Authors**: Yukai Wu, Yunpeng Huan, Shuai Zheng, Hongguang Zhu, Zhenfeng Zhu, Chuangchuang Tan, Yao Zhao, Kunlun He  
+**Category**: cs.AI  
+**Published**: 2026-12-18  
 **Score**: 22.0  
 **Type**: new  
-**ArXiv ID**: 2612.25827v1  
+**ArXiv ID**: 2612.29028v1  
 
 #### Abstract
-Long-horizon agents solve complex tasks through multi-turn tool calling, where tool responses dominate the trajectory tokens and incur substantial prefill costs. Under periodic context compaction, identical tool responses frequently reappear after a different prefix and at different positions, yet t...
+Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Alt...
 
 ---
 
-### 13. [Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](https://arxiv.org/abs/2612.26079v1)
+### 22. [Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons](https://arxiv.org/abs/2612.27501v1)
 
-**Authors**: Tongxu Luo, Jiaxi Bi, Zilong Huang, Yuxuan Cheng, Chenglong Shi, Yuxin Chen, Yi Zhang, Minghao Wu, Ziang Ye, Tianjie Ju, Aiden Lin, Guo Zhu, Chenming Xu, Hejia Zhang, Shengnan Chen, Yibo Zhang, Shuyi Zhang, Hao Qin, Fan Bu, Longtai Xie, Xiaotong Zhang, Fei Xiong, Benyou Wang, Zhengyang Tang, Xierui Song  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
+**Authors**: Amirlan Kalmukhan  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
 **Score**: 22.0  
 **Type**: new  
-**ArXiv ID**: 2612.26079v1  
+**ArXiv ID**: 2612.27501v1  
 
 #### Abstract
-Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions ...
+Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent state. We test it in speech recognition with five CTC encoders of about 29M parameters, trained identically for 12,000 steps on 100 hours of speaker-...
 
 ---
 
-### 14. [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](https://arxiv.org/abs/2612.26283v1)
+### 23. [When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents](https://arxiv.org/abs/2612.28456v1)
 
-**Authors**: Ilias Tsingenopoulos, Shae McFadden, Abel Rodriguez Romero, Joppe Bos  
+**Authors**: Zihang Yu, Ruitong Liu, Siyuan Li, Junyu Lin, Yuxuan Tian, Xiaocen Liu, Lai Wei  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 12.0  
+**Published**: 2026-12-18  
+**Score**: 21.5  
 **Type**: new  
-**ArXiv ID**: 2612.26283v1  
+**ArXiv ID**: 2612.28456v1  
 
 #### Abstract
-The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends...
+Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization acro...
 
 ---
 
-### 15. [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](https://arxiv.org/abs/2612.25928v1)
+### 24. [KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay](https://arxiv.org/abs/2612.28786v1)
 
-**Authors**: Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang, Yuen Zeng, Wenhao Fang, Peilin Li, Junye Zhang, Tao Zhou, Chenyang Wang, Chenhui Zhu, Yilin Zhang, Tianyang Gao, Diandian Xin, Yuanyuan Wang, Shenghao Wan, Fanhao Mu, Xingyu Shi, Harry Jiang, Zhixin Cai, Stella Lin, Shichao Wang, Jie Cao, Ray Zhang, Gaowei Fan, Shiqi Gao, Yanling Liao, Yaowei Zheng, Yifan Fu, Yuanlong Yan, Bingmiao Gao, Richong Zhang, Jianxin Li  
+**Authors**: FeiYu Wu, Xu Zheng, YiMing Dai, Zhuocheng Wang, Hui Li  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 11.5  
+**Published**: 2026-12-18  
+**Score**: 21.5  
 **Type**: new  
-**ArXiv ID**: 2612.25928v1  
+**ArXiv ID**: 2612.28786v1  
 
 #### Abstract
-In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets...
+Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, an...
 
 ---
 
-### 16. [LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models](https://arxiv.org/abs/2612.26357v1)
+### 25. [Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback](https://arxiv.org/abs/2612.29096v1)
 
-**Authors**: Wenzhe Gu, Jiawei Liu, Shaokang Dong, Jingze Song, Longfei Liao, Hongwei Yuan, Shangge Liu, Yukun Chen, Minjin Xie, Ziting Li, Minghang Deng, Xiyang Du, Xianhui Lin, Qian Feng, Borui Kang, Weihong Lin, Peng Zhang  
+**Authors**: Vicente Barros, Luis Carlos Casanova Afonso, Jorge Miguel Ferreira da Silva, Jo\~ao Rafael Almeida, Jos\'e Luis Oliveira  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 11.0  
+**Published**: 2026-12-18  
+**Score**: 21.0  
 **Type**: new  
-**ArXiv ID**: 2612.26357v1  
+**ArXiv ID**: 2612.29096v1  
 
 #### Abstract
-Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine whether the source text contains a match for a given target, and how many matching spans exist and wh...
+Reinforcement learning from verifiable rewards (RLVR) trains a code policy against a test suite, so what it can learn is bounded by the distinctions that suite draws. Practice summarises a suite by the number of tests it holds. If no sampled program separates two tests, they state the same constrain...
 
 ---
 
-### 17. [Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models](https://arxiv.org/abs/2612.26552v1)
+### 26. [How Language Structure Shapes Cross-Lingual Model Merging](https://arxiv.org/abs/2612.27812v1)
 
-**Authors**: Sherry Dongqi Bao, Weida Wang, Todd A. Hare  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 11.0  
+**Authors**: William Lane  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 21.0  
 **Type**: new  
-**ArXiv ID**: 2612.26552v1  
+**ArXiv ID**: 2612.27812v1  
 
 #### Abstract
-Large language models (LLMs) increasingly inform consequential decisions, where erroneous outputs risk harm and withholding a response forfeits potential benefits. Yet prior studies report mixed findings on whether and how LLMs respond to prompted stakes (e.g., point incentives, monetary payoffs, or...
+Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts, three dense model families, and two training objectives, we show th...
 
 ---
 
-### 18. [Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](https://arxiv.org/abs/2612.25603v1)
+### 27. [A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth](https://arxiv.org/abs/2612.28238v1)
 
-**Authors**: Chufan Gao, Timo Kohlberger, Tiffany Chen, Maddie Traverse, Fayaz Jamil, Liron Yatziv, Dave Steiner, Mike Schaekermann, Yun Liu, Tiya Tiyasirichokchai, Shravya Shetty, Kavi Goel, Dale Webster, Avinatan Hassadim, Yossi Matias, Katherine Chou, Quang Duong, Daniel Golden, Peggy Bui  
-**Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 2.5  
+**Authors**: Runyang You, Zhiyuan Liu, Juntao Cheng, Tiezheng Yu, Yongqi Li, Wenjie Li  
+**Category**: cs.CL  
+**Published**: 2026-12-18  
+**Score**: 21.0  
 **Type**: new  
-**ArXiv ID**: 2612.25603v1  
+**ArXiv ID**: 2612.28238v1  
 
 #### Abstract
-Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evalua...
+Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from their shared base model a...
 
 ---
 
-### 19. [AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models](https://arxiv.org/abs/2612.25630v1)
+### 28. [Composable and Exact Context Parallelism for Million-Token LLM Training](https://arxiv.org/abs/2612.28227v1)
 
-**Authors**: Jip J. Dekker, Edward Lam, Pierre Le Bodic, Peter J. Stuckey, Allen Z. Zhong  
+**Authors**: Honghao Ma (Huawei Technologies), Hengmao Zhang (Huawei Technologies)  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 2.5  
+**Published**: 2026-12-18  
+**Score**: 17.5  
 **Type**: new  
-**ArXiv ID**: 2612.25630v1  
+**ArXiv ID**: 2612.28227v1  
 
 #### Abstract
-Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise i...
+Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and look...
 
 ---
 
-### 20. [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](https://arxiv.org/abs/2612.26947v1)
+### 29. [Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs](https://arxiv.org/abs/2612.29121v1)
 
-**Authors**: Aymen Fakhreddine  
+**Authors**: Lorenzo Calisti, Leonardo Bigelli, Emanuele Lattanzi  
 **Category**: cs.AI  
-**Published**: 2026-12-17  
-**Score**: 2.5  
+**Published**: 2026-12-18  
+**Score**: 15.0  
 **Type**: new  
-**ArXiv ID**: 2612.26947v1  
+**ArXiv ID**: 2612.29121v1  
 
 #### Abstract
-Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entropy a...
+Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity...
+
+---
+
+### 30. [ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://arxiv.org/abs/2612.29160v1)
+
+**Authors**: Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng, Ruiyang Si, Kewei Zhang, Zhen Dong, Yuqi Su, Daquan Zhou  
+**Category**: cs.AI  
+**Published**: 2026-12-18  
+**Score**: 14.5  
+**Type**: new  
+**ArXiv ID**: 2612.29160v1  
+
+#### Abstract
+Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens...
 
 ---
 
