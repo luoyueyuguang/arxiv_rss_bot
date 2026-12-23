@@ -1,6 +1,6 @@
 # Chip Design / EDA Papers
 
-- **Last Updated**: 2026-12-09 19:56:07 UTC
+- **Last Updated**: 2026-12-23 13:04:23 UTC
 - **Total Filtered Papers**: 7
 - **Displaying**: 7 (arxiv: 7)
 - **Papers with Ratings**: 0
