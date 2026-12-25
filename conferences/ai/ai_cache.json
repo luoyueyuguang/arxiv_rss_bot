@@ -1,8 +1,8 @@
 {
   "name": "ai",
   "conference": "AI / AI for Science",
-  "last_updated": "2026-12-24T13:13:02.679874+00:00",
-  "paper_count": 30,
+  "last_updated": "2026-12-25T13:01:53.751810+00:00",
+  "paper_count": 31,
   "papers": [
     {
       "forum_id": "mlr-icml25-1",
@@ -192,6 +192,29 @@
       "ratings": [],
       "score": 33.0,
       "updated_at": "2026-08-14T07:42:25.045743+00:00"
+    },
+    {
+      "forum_id": "2612.39160",
+      "paper_number": -1,
+      "title": "Mathformer: Controlled Agentic Reasoning for Real-world Autoformalization",
+      "authors": [
+        "Danilo Gusicuma, Lan Zhang, Xin Quan, Andr\\'e Freitas"
+      ],
+      "keywords": [
+        "cs.AI",
+        "ICML"
+      ],
+      "abstract": "arXiv:2612.39160v1 Announce Type: new \nAbstract: Mathematical proofs are mostly communicated in textbooks and papers, where a single argument can depend on definitions introduced several sections earlier, results cited from other work, and intermediate steps left to the reader. Autoformalizing such a proof requires reconstructing those dependencies, deciding which formal objects capture the author's meaning, and establishing the claim under the intended assumptions. To address the problem of real-world autoformalization, we present Mathformer, a framework for controlled agentic reasoning targeting complex autoformalizations. Its 16 workflows specify 302 reasoning and control steps coordinating over 180 skills. The workflows communicate through the artifacts and judgments they exchange, fro",
+      "pdf_link": "https://arxiv.org/pdf/2612.39160.pdf",
+      "forum_link": "https://arxiv.org/abs/2612.39160",
+      "submission_date": "2026-12-25T05:00:00+00:00",
+      "conference": "ICML",
+      "source": "arxiv",
+      "average_rating": null,
+      "rating_count": 0,
+      "ratings": [],
+      "score": 31.5,
+      "updated_at": "2026-12-25T13:01:19.971429+00:00"
     },
     {
       "forum_id": "mlr-icml25-46",
